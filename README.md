@@ -70,6 +70,7 @@ Modern browsers with WebAssembly, Canvas, and Web Workers can handle tasks that 
 | [FFmpeg.wasm](https://ffmpegwasm.netlify.app/) | FFmpeg compiled to WebAssembly for browser use. |
 | [Clipchamp](https://clipchamp.com/) | Microsoft's browser-based video editor. |
 | [Kapwing](https://www.kapwing.com/) | Online video editing and content creation platform. |
+| [Valmera Browser Trim](https://valmera.io/online-video-editor#free-trim) | Keep or remove a timed section and download an MP4. Processing stays on the device. No account required. |
 
 ## AI Tools
 
