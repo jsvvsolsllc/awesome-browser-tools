@@ -58,6 +58,7 @@ Modern browsers with WebAssembly, Canvas, and Web Workers can handle tasks that 
 | [Squoosh](https://squoosh.app/) | Google's image compression web app. |
 | [Photopea](https://www.photopea.com/) | Advanced browser-based image editor (Photoshop alternative). |
 | [SVGOMG](https://jakearchibald.github.io/svgomg/) | SVG optimizer with a web GUI. |
+| [Offline GIF Editor](https://offlinegifeditor.com/) | Edit, crop, compress for Discord/Slack, remove backgrounds, and convert GIF/WebP/APNG/MP4 locally in-browser with zero uploads. |
 
 ## Video Tools
 
