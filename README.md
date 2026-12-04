@@ -67,6 +67,7 @@ Modern browsers with WebAssembly, Canvas, and Web Workers can handle tasks that 
 | [MiOffice Video Convert](https://mioffice.ai/tools/video/convert) | Convert video formats — MP4, WebM, AVI, MOV. Client-side. |
 | [MiOffice Video Trim](https://mioffice.ai/tools/video/trim) | Trim and cut video clips locally in browser. |
 | [MiOffice GIF Maker](https://mioffice.ai/tools/video/gif-maker) | Create GIFs from video. Runs locally with WASM. |
+| [mp4 to mp3](https://vidtomp3.net/) | VidToMP3 extracts and trims an audio track from a local video in the browser without uploading the source file. |
 | [FFmpeg.wasm](https://ffmpegwasm.netlify.app/) | FFmpeg compiled to WebAssembly for browser use. |
 | [Clipchamp](https://clipchamp.com/) | Microsoft's browser-based video editor. |
 | [Kapwing](https://www.kapwing.com/) | Online video editing and content creation platform. |
