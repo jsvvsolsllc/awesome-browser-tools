@@ -70,6 +70,7 @@ Modern browsers with WebAssembly, Canvas, and Web Workers can handle tasks that 
 | [FFmpeg.wasm](https://ffmpegwasm.netlify.app/) | FFmpeg compiled to WebAssembly for browser use. |
 | [Clipchamp](https://clipchamp.com/) | Microsoft's browser-based video editor. |
 | [Kapwing](https://www.kapwing.com/) | Online video editing and content creation platform. |
+| [Device Tool Shed Webcam Test](https://devicetoolshed.com/webcam-test/) | Preview local camera video and read resolution and frame rate. |
 
 ## AI Tools
 
