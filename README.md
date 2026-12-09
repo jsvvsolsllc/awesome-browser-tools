@@ -39,6 +39,7 @@ Modern browsers with WebAssembly, Canvas, and Web Workers can handle tasks that 
 | [MiOffice XLSX to PDF](https://mioffice.ai/tools/pdf/xlsx-to-pdf) | Convert Excel spreadsheets to PDF locally. |
 | [PDF.js](https://mozilla.github.io/pdf.js/) | Mozilla's open-source PDF viewer for the web. |
 | [PDF-LIB](https://pdf-lib.js.org/) | Create and modify PDFs in any JavaScript environment. |
+| [ToolyPDF](https://toolypdf.com) | Free PDF and image tools in the browser: merge, split, compress, rotate, watermark and convert. No account. |
 | [Stirling PDF](https://github.com/Stirling-Tools/Stirling-PDF) | Self-hosted PDF manipulation tool. |
 
 ## Image Tools
