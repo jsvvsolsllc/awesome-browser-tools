@@ -104,6 +104,7 @@ Modern browsers with WebAssembly, Canvas, and Web Workers can handle tasks that 
 | [ExifCleaner](https://exifcleaner.com/) | Desktop app to remove EXIF metadata from images. |
 | [Hat.sh](https://hat.sh/) | Encrypt and decrypt files in the browser using streaming. |
 | [PrivateBin](https://privatebin.info/) | Zero-knowledge pastebin. |
+| [OmniMice Metadata Stripper](https://omnimice.com/tools/metadata-remover/) | Inspect and wipe EXIF, GPS, and PDF metadata locally in the browser with zero uploads. |
 
 ---
 
