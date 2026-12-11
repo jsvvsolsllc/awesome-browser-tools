@@ -93,6 +93,7 @@ Modern browsers with WebAssembly, Canvas, and Web Workers can handle tasks that 
 | [FileSaver.js](https://github.com/nicedaycode/FileSaver.js) | Save generated files on the client side. |
 | [JSZip](https://stuk.github.io/jszip/) | Create, read, and edit .zip files with JavaScript. |
 | [SheetJS](https://sheetjs.com/) | Spreadsheet data parser and writer for the browser. |
+| [QR Code Shed](https://qrcodeshed.com/bulk-qr-code-generator/) | Convert a CSV to a ZIP of individually named QR images in the browser. |
 
 ## Privacy Tools
 
