@@ -45,6 +45,7 @@ Modern browsers with WebAssembly, Canvas, and Web Workers can handle tasks that 
 
 | Tool | Description |
 |------|-------------|
+| [Minecraft Pixel Art](https://minecraft-pixel-art.com/editor/blueprint) | Convert an image into a Minecraft block blueprint with material counts and a PNG reference. |
 | [MiOffice Image Compress](https://mioffice.ai/tools/image/compress) | Compress images up to 90% smaller. Browser-based, no upload. |
 | [MiOffice Image Resize](https://mioffice.ai/tools/image/resize) | Resize images to exact dimensions. Runs entirely client-side. |
 | [MiOffice Image Crop](https://mioffice.ai/tools/image/crop) | Crop images with precision in browser. No server needed. |
