@@ -93,6 +93,7 @@ Modern browsers with WebAssembly, Canvas, and Web Workers can handle tasks that 
 | [FileSaver.js](https://github.com/nicedaycode/FileSaver.js) | Save generated files on the client side. |
 | [JSZip](https://stuk.github.io/jszip/) | Create, read, and edit .zip files with JavaScript. |
 | [SheetJS](https://sheetjs.com/) | Spreadsheet data parser and writer for the browser. |
+| [Class Check](https://redbridgedev.ai.kr/class-check/) | Compare pasted class rosters and payments locally to spot missing, duplicate or refunded bookings. Korean interface. |
 
 ## Privacy Tools
 
